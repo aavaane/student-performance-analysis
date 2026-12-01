@@ -1,0 +1,34 @@
+
+STUDENT PERFORMANCE DATA ANALYSIS
+Research Findings
+
+Dataset:
+UCI Student Performance Dataset
+Mathematics records: 395
+
+1. STUDY TIME ANALYSIS
+Students in study-time category 3
+had the highest average final grade: 11.40.
+
+2. ABSENCE ANALYSIS
+Average absences: 5.71.
+Correlation with final grade: 0.034.
+
+3. PARENT EDUCATION ANALYSIS
+Mother education correlation: 0.217.
+Father education correlation: 0.152.
+
+4. CORRELATION ANALYSIS
+G2 correlation with G3: 0.905.
+G1 correlation with G3: 0.801.
+
+CONCLUSION:
+Previous academic grades showed the strongest
+linear association with final grades among
+the selected variables.
+
+Study time, parental education and absences
+showed weaker associations.
+
+These results describe associations and do
+not establish causal relationships.
