@@ -86,7 +86,23 @@ Previous academic grades (G1 and G2) showed the strongest correlations with fina
 
 These variables represent previous academic performance and should be distinguished from background and behavioural factors such as study time, absences and parental education.
 
-## 7. Key Observations
+
+## 7. Visualisations
+
+### Study Time Analysis
+![Study Time Analysis](study_time_analysis.png)
+
+### Absence Analysis
+![Absence Analysis](absence_analysis.png)
+
+### Parental Education Analysis
+![Parental Education Analysis](parent_education_analysis.png)
+
+### Correlation Heatmap
+![Correlation Heatmap](correlation_heatmap.png)
+
+
+## 8. Key Observations
 Previous academic grades showed strong positive correlations with final grades.
 Parental education showed weak positive correlations.
 Study time showed a very weak positive correlation.
@@ -94,12 +110,13 @@ School absences showed almost no linear correlation with final grades.
 
 These observations describe patterns within the dataset and do not establish cause-and-effect relationships.
 
-## 8. Limitations
+
+## 9. Limitations
 The analysis is based on 395 student records from one subject.
 Correlation does not imply causation.
 Linear correlation may not capture complex relationships between variables.
 Findings may not generalise to all student populations.
-## 9. Conclusion
+## 10. Conclusion
 
 This project demonstrates how exploratory data analysis can be used to investigate factors associated with academic performance.
 
@@ -109,7 +126,7 @@ Parental education, study time and school absences showed comparatively weaker r
 
 The findings highlight the importance of analysing educational data carefully and distinguishing statistical association from causation.
 
-## 10. Installation and Execution
+## 11. Installation and Execution
 Install dependencies
 ### Install dependencies
 
@@ -131,7 +148,7 @@ python student_analysis.py
 ```
 
 
-## 11. Project Structure
+## 12. Project Structure
 
 ```text
 student-performance-analysis/
@@ -143,7 +160,7 @@ student-performance-analysis/
 ```
 
 
-## 12. Author
+## 13. Author
 
 Avani Shalik Gawande
 Undergraduate Student, Electrical Engineering
