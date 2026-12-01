@@ -87,16 +87,17 @@ Previous academic grades (G1 and G2) showed the strongest correlations with fina
 These variables represent previous academic performance and should be distinguished from background and behavioural factors such as study time, absences and parental education.
 
 
+
 ## 7. Visualisations
 
-### Study Time Analysis
+### Study Time vs Final Grades
 ![Study Time Analysis](study_time_analysis.png)
 
-### Absence Analysis
+### School Absences vs Final Grades
 ![Absence Analysis](absence_analysis.png)
 
 ### Parental Education Analysis
-![Parental Education Analysis](parent_education_analysis.png)
+![Parental Education](parent_education_analysis.png)
 
 ### Correlation Heatmap
 ![Correlation Heatmap](correlation_heatmap.png)
